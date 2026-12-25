@@ -1,5 +1,7 @@
 # Weak existence for unregularized local–stochastic volatility models under measurable coefficients
 
+[![Lean verification](https://github.com/nakashima-hikaru/weak-lsv-existence/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/nakashima-hikaru/weak-lsv-existence/actions/workflows/lean.yml)
+
 Hikaru Nakashima
 
 Preprint (25 December 2026), with accompanying Lean 4 formalization.
