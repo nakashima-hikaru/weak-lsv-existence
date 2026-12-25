@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use or discuss this work, please cite the accompanying manuscript."
+title: "Weak existence for unregularized local-stochastic volatility models under measurable coefficients"
+authors:
+  - given-names: Hikaru
+    family-names: Nakashima
+version: 1.0.0
+date-released: 2026-12-25
+repository-code: "https://github.com/nakashima-hikaru/weak-lsv-existence"
+preferred-citation:
+  type: unpublished
+  title: "Weak existence for unregularized local-stochastic volatility models under measurable coefficients"
+  authors:
+    - given-names: Hikaru
+      family-names: Nakashima
+  year: 2026
+  url: "https://github.com/nakashima-hikaru/weak-lsv-existence"
+  notes: "Preprint, version 1.0.0."

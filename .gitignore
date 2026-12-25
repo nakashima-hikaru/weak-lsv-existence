@@ -1,0 +1,7 @@
+/lean/.lake/
+/lean/logs/
+*.aux
+*.fls
+*.fdb_latexmk
+*.out
+*.log

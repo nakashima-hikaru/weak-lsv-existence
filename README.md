@@ -2,11 +2,35 @@
 
 Hikaru Nakashima
 
-This repository contains the manuscript and its accompanying Lean 4 formalization.
+Preprint (25 December 2026), with accompanying Lean 4 formalization.
 
 - [Manuscript (PDF)](lsv_weak_existence.pdf)
 - [LaTeX source](lsv_weak_existence.tex)
 - [Lean formalization](lean/README.md)
 - [Verification scope](lean/Verification.md)
 
-The Lean project pins its toolchain and dependencies. Run `cd lean && bash verify.sh` to reproduce the build and audit checks.
+## Citation
+
+Nakashima, H. (2026). *Weak existence for unregularized local-stochastic volatility models under measurable coefficients*. Preprint, version 1.0.0. <https://github.com/nakashima-hikaru/weak-lsv-existence>.
+
+```bibtex
+@unpublished{Nakashima2026WeakLSV,
+  author = {Nakashima, Hikaru},
+  title = {Weak existence for unregularized local-stochastic volatility models under measurable coefficients},
+  year = {2026},
+  note = {Preprint, version 1.0.0},
+  url = {https://github.com/nakashima-hikaru/weak-lsv-existence}
+}
+```
+
+## Verification
+
+The Lean project pins its toolchain and dependencies. Install Lean using elan, then run:
+
+```sh
+cd lean
+lake exe cache get
+bash verify.sh
+```
+
+GitHub Actions runs `verify.sh` (build, six proof checks, and axiom audit). See the [formalization README](lean/README.md) for precise verified scope. The manuscript is a preprint, not a peer-reviewed publication.

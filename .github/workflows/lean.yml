@@ -1,0 +1,31 @@
+name: Lean verification
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@fe408643ea7367d8c0404a8be3975bb145f5fb64
+        with:
+          lake-package-directory: lean
+          auto-config: false
+          use-mathlib-cache: true
+          use-github-cache: false
+      - name: Verify main proof and six checks
+        working-directory: lean
+        env:
+          LEAN_NUM_THREADS: '2'
+        run: bash verify.sh
+      - name: Upload proof audit logs
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: lean-verification
+          path: lean/logs/
+          if-no-files-found: warn
+          retention-days: 30
