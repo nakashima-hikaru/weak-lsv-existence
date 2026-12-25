@@ -12,6 +12,7 @@ We prove weak existence for unregularized local–stochastic volatility models w
 
 ## Manuscript and formalization
 
+- [Version 1.0.0 (PDF and release)](https://github.com/nakashima-hikaru/weak-lsv-existence/releases/tag/v1.0.0)
 - [Manuscript (PDF)](lsv_weak_existence.pdf)
 - [LaTeX source](lsv_weak_existence.tex)
 - [Lean formalization](lean/README.md)
@@ -19,7 +20,7 @@ We prove weak existence for unregularized local–stochastic volatility models w
 
 ## Citation
 
-Nakashima, H. (2026). *Weak existence for unregularized local-stochastic volatility models under measurable coefficients*. Preprint, version 1.0.0. <https://github.com/nakashima-hikaru/weak-lsv-existence>.
+Nakashima, H. (2026). *Weak existence for unregularized local-stochastic volatility models under measurable coefficients*. Preprint, version 1.0.0. <https://github.com/nakashima-hikaru/weak-lsv-existence/releases/tag/v1.0.0>.
 
 ```bibtex
 @unpublished{Nakashima2026WeakLSV,
@@ -27,7 +28,7 @@ Nakashima, H. (2026). *Weak existence for unregularized local-stochastic volatil
   title = {Weak existence for unregularized local-stochastic volatility models under measurable coefficients},
   year = {2026},
   note = {Preprint, version 1.0.0},
-  url = {https://github.com/nakashima-hikaru/weak-lsv-existence}
+  url = {https://github.com/nakashima-hikaru/weak-lsv-existence/releases/tag/v1.0.0}
 }
 ```
 
